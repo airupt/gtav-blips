@@ -1,0 +1,10 @@
+{
+  "name": "gtav-blips",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "gtav-blips.airupt.dev", "custom_domain": true }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "gtav-blips",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Every GTA V map blip sprite with its name and ID.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "ids": "node ids.mjs",
+    "export": "dotnet run -c Release --project export -- data export/blip-ids.json",
+    "stage": "node publish.mjs data stage",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@aws-sdk/client-s3": "^3.1192.0",
+    "vite": "^8.4.4",
+    "wrangler": "^4.175.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}
